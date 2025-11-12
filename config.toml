@@ -1,0 +1,40 @@
+[bot]
+# Bot token
+token = ""
+
+# Bot owners
+# Владельцы бота
+owners = []
+
+[logs]
+# true, if the log should display date and time of events
+# true, если в журнале должны отображаться дата и время событий
+show_datetime = true
+
+# Date and time format in logs
+# Формат даты и времени в журналах
+datetime_format = "%Y-%m-%d %H:%M:%S"
+
+# true if you need to display logs of all levels, including debug
+# false if everything EXCEPT debug
+
+# true, если вам нужно отобразить логи всех уровней, включая debug
+# false, если все, кроме debug
+show_debug_logs = true
+
+# true, if date and time should be displayed in UTC
+# true, если дата и время должны отображаться в формате UTC
+time_in_utc = false
+
+# Logs format: json or console
+# Формат журналов: json или консольный
+renderer = "console"
+
+# true if the "console" format should have color output
+# (may not be available on every OS)
+# see https://www.structlog.org/en/stable/getting-started.html#your-first-log-entry
+
+# значение true, если формат "console" должен содержать цветовой вывод
+# (может быть доступен не в каждой операционной системе)
+# смотрите https://www.structlog.org/en/stable/getting-started.html#your-first-log-entry
+use_colors_in_console = true

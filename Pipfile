@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+aiogram = "*"
+ujson = "*"
+aiohttp = {extras = ["speedups"], version = "*"}
+aiodns = "*"
+structlog = "*"
+pydantic = "*"
+"fluent.runtime" = "*"
+"fluent.syntax" = "*"
+colorama = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
